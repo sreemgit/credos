@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN FORM DESIGN USING CSS </title>
+    <style>
+        label,
+        a {
+            /* font-weight:bold; */
+            font-size:larger;
+            margin-left: 10px;
+            margin-top: 20px;
+            display: block;
+            font-family:'Times New Roman', Times, serif;
+        }
+
+        input {
+            /* border: 2px solid rgb(231, 10, 183); */
+            border: 2px solid green;
+            border-radius: 8px;
+            width: 90%;
+            height: 30px;
+            margin-left: 10px;
+        }
+
+        button {
+            width: 92%;
+            height: 42px;
+            margin: 10px 10px;
+            background-color: blue;
+            color: aquamarine;
+            font-size: 25px;
+            border-radius: 16px;         
+
+        }
+
+        a:hover {
+            /* color: green; */
+            color: blue;
+        }
+
+        button:hover{
+            background-color:green;
+        }
+    </style>
+</head>
+
+<body style="background: linear-gradient(#b7edf3,#34b7df);">
+
+    <div class="outer_div" style="border: 0px solid red; min-height: 100vh;">
+
+        <div class="inner_div" style="border: 0px solid blue; min-height: 100vh; display: flex; justify-content: center; align-items: center;">
+            <!-- min-height: 100vh; display: flex; justify-content: center; align-items: center;          
+             min-height: 100vh; to keep the screen content viewable 100 %
+             display: flex; to keep content position center by following justify-content & align-items need to give
+              justify-content: center; to keep the content center in WIDTH
+               align-items: center; to keep the content center in HEIGHT  -->
+
+               <div style="width: 350px;padding-top: 10px; margin-bottom: 0px;box-shadow: 0 0 10px green;border-radius: 20px; ">
+                    
+                    <h1 style="margin-left: 5px;"> Login To Your Account</h1>
+                    <form>
+                    <label>Email Address</label>
+                    <br>
+                    <input type="email" placeholder="Enter your email" required>
+                    <br>
+                    <label>Password</label>
+                    <br>
+                    <input type="password" placeholder="Enter your password" required>
+
+                    <label>Remember Me <input type="checkbox" style="margin-right:  10px; width: 25px; height: 20px;">
+                    </label> <a class="#">Forgot Passsword?</a>
+
+                    <br>
+                    <button type="submit">Login</button>
+                    <br>
+                    </form>
+                    <a class="#">New User!!! click Here to Registernow</a>
+                    <br>
+
+                </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
